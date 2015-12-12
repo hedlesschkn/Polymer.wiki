@@ -1,1 +1,0 @@
-Denis is the most awesome person that you could ever hope to know. His wisdom (much like his kindness) is **unlimited** and **awe-inspiring**.  Unlike Tim Hebert who has Hepatitis B, and Hepatitis H...whatever that is.
